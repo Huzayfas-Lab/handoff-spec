@@ -1,12 +1,27 @@
 {
   "name": "handoff-spec",
   "owner": { "name": "Huzayfas-Lab" },
-  "description": "Handoff and to-spec skills for Claude Code.",
+  "description": "Handoff and to-spec skills for Claude Code, plus Matt Pocock's grill-me on its own.",
   "plugins": [
     {
       "name": "handoff-spec",
       "source": "./",
       "description": "/handoff saves and resumes session state in HANDOFF.md. /to-spec turns a messy list of wants into ordered spec files."
+    },
+    {
+      "name": "grill-me",
+      "description": "Only Matt Pocock's /grill-me and the grilling skill it runs, taken from github.com/mattpocock/skills (MIT).",
+      "author": { "name": "Matt Pocock", "url": "https://www.aihero.dev" },
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mattpocock/skills.git",
+        "path": "skills/productivity",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": ["./grill-me", "./grilling"]
     }
   ]
 }
