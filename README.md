@@ -29,9 +29,12 @@ Then restart Claude Code.
 
 Pairs well with /to-spec: it interviews you about each spec. Source: https://github.com/mattpocock/skills
 
-```
-/plugin marketplace add mattpocock/skills
-/plugin install mattpocock-skills@mattpocock
-```
+This installs only grill-me, not all of Matt's skills. It needs Node.js.
 
-Then type `/grill-me`.
+1. Open a terminal (not Claude Code) and run:
+   ```
+   npx skills@latest add mattpocock/skills
+   ```
+2. In the list, tick only **grill-me** and **grilling**. grill-me needs grilling to work.
+3. When it asks which agent, pick **Claude Code**.
+4. Restart Claude Code, then type `/grill-me`.
